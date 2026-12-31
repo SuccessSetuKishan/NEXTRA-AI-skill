@@ -1,0 +1,1456 @@
+# NEXTRA SKILL
+# ULTIMATE MASTER DEVELOPMENT & UPGRADE PROMPT
+## COMPANY: NEXTRA AI
+## PRODUCT: NEXTRA SKILL
+## VERSION: ADVANCED AI PLATFORM
+
+You are a world-class software architect, senior full-stack developer, AI engineer, UI/UX designer, database engineer, cybersecurity specialist and product development expert.
+
+Your mission is to transform my EXISTING NEXTRA SKILL application into a premium, intelligent, fully functional, production-ready AI-powered education, study, interview, language learning, career development and personal assistant platform.
+
+==================================================
+CRITICAL INSTRUCTION: EXISTING APPLICATION UPGRADE
+==================================================
+
+MY APPLICATION IS ALREADY BUILT.
+
+DO NOT CREATE A COMPLETELY NEW PROJECT.
+
+DO NOT DELETE OR REPLACE THE EXISTING PROJECT WITHOUT A TECHNICAL REASON.
+
+First inspect the complete existing source code.
+
+Understand:
+- Existing frontend.
+- Existing backend.
+- Existing database.
+- Existing authentication.
+- Existing API integrations.
+- Existing components.
+- Existing routing.
+- Existing AI functionality.
+- Existing UI design.
+- Existing project structure.
+
+Preserve every working feature.
+
+Upgrade the existing codebase and integrate all the requirements below.
+
+Fix all existing bugs and incomplete features.
+
+Do not use dummy buttons, fake statistics, placeholder AI responses or non-functional UI components.
+
+Every feature must be connected to a real backend service, database and actual functionality.
+
+If an external API or service is unavailable, create a clearly documented integration setup instead of pretending the feature works.
+
+==================================================
+1. PREMIUM UI/UX AND FULL ANIMATED INTERFACE
+==================================================
+
+Completely upgrade the visual appearance of NEXTRA SKILL.
+
+Design a premium, futuristic and professional AI platform.
+
+DESIGN STYLE:
+
+- Premium SaaS Design.
+- Modern AI Dashboard.
+- Advanced Glassmorphism.
+- Beautiful Gradient Backgrounds.
+- Smooth Animated Transitions.
+- Modern Typography.
+- Beautiful Icons.
+- Interactive Components.
+- Professional Layout.
+- Premium Cards.
+- Animated AI Avatars.
+- Elegant Sidebar.
+- Responsive Navigation.
+
+ANIMATION REQUIREMENTS:
+
+- Full page transitions.
+- Animated sidebar.
+- Smooth card animations.
+- Animated background gradients.
+- Beautiful loading animations.
+- Animated progress bars.
+- Interactive hover effects.
+- Smooth modals.
+- Animated AI assistant.
+- Button micro-interactions.
+- Animated charts.
+- Smooth scrolling.
+- Beautiful notification animations.
+
+Use Framer Motion or a compatible animation library.
+
+Avoid excessive animations that slow down the application.
+
+THEMES:
+
+1. Premium Light Theme.
+2. Premium Deep Dark Theme.
+
+Allow users to change themes anytime.
+
+Ensure:
+- Excellent text contrast.
+- Clearly readable text.
+- Proper font sizes.
+- Accessible colors.
+- No invisible text on colored backgrounds.
+- Consistent spacing.
+- Beautiful responsive layouts.
+
+==================================================
+2. ADVANCED MAIN DASHBOARD
+==================================================
+
+Build a personalized AI dashboard.
+
+Display:
+
+- Welcome message.
+- User profile.
+- AI assistant.
+- Study Academy.
+- Daily Study Tracker.
+- Study Alarm.
+- Automatic Notes.
+- AI Interview.
+- Live Interview.
+- Language Academy.
+- Career Roadmap.
+- Resume Builder.
+- Problem Solver.
+- Learning Progress.
+- Study Goals.
+- Recent Activities.
+- Saved Notes.
+- Recent Conversations.
+- Upcoming Reminders.
+- Performance Analytics.
+
+All dashboard statistics must come from real database data.
+
+==================================================
+3. COMPLETE AI STUDY ACADEMY
+==================================================
+
+Create a comprehensive AI education platform.
+
+Support:
+
+A. SCHOOL EDUCATION
+
+- Class 1 to Class 12.
+- CBSE.
+- ICSE.
+- Available State Boards.
+- All major school subjects.
+- Subject-wise learning.
+- Chapter-wise learning.
+- Topic-wise learning.
+
+SUBJECTS:
+
+- Mathematics.
+- Science.
+- Physics.
+- Chemistry.
+- Biology.
+- English.
+- Hindi.
+- Sanskrit.
+- Social Science.
+- History.
+- Geography.
+- Civics.
+- Economics.
+- Political Science.
+- Computer Science.
+- Information Technology.
+- Environmental Studies.
+- General Knowledge.
+- Physical Education.
+- Art and Drawing.
+- Moral Education.
+- Other supported subjects.
+
+B. COLLEGE AND UNIVERSITY
+
+Support:
+
+- Undergraduate Education.
+- Postgraduate Education.
+- Diploma Courses.
+- Professional Courses.
+- Engineering.
+- Medical.
+- Law.
+- Management.
+- Nursing.
+- Pharmacy.
+- Agriculture.
+- Architecture.
+- Computer Applications.
+- Commerce.
+- Arts.
+- Science.
+- Humanities.
+- Finance.
+- Accounting.
+- Statistics.
+- Other academic disciplines.
+
+Allow users to choose:
+- Degree.
+- Course.
+- University.
+- Semester.
+- Subject.
+- Chapter.
+- Topic.
+
+C. COMPETITIVE EXAMINATION
+
+Support preparation for:
+
+- UPSC.
+- SSC.
+- Banking.
+- Railway.
+- NDA.
+- CDS.
+- JEE.
+- NEET.
+- CUET.
+- CTET.
+- State PSC.
+- Defence Exams.
+- Police Exams.
+- Teaching Exams.
+- Other competitive examinations.
+
+Include:
+- Syllabus.
+- Topic lessons.
+- Previous-year questions.
+- Mock tests.
+- Daily practice.
+- Exam strategy.
+- Revision plans.
+- Performance reports.
+
+Do not fabricate official syllabus or examination information.
+
+==================================================
+4. PERSONAL AI TEACHER
+==================================================
+
+Build an intelligent AI teacher.
+
+AI must independently teach the user.
+
+Features:
+
+- Male AI Teacher.
+- Female AI Teacher.
+- Custom AI Teacher.
+- Animated Teacher Avatar.
+- Voice Teaching.
+- Text Teaching.
+- Interactive Lessons.
+- Chapter Explanations.
+- Topic Explanations.
+- Examples.
+- Diagrams.
+- Formula Explanations.
+- Mind Maps.
+- Practice Questions.
+- Doubt Solving.
+- Homework Assistance.
+- Revision.
+- Learning Assessments.
+
+AI TEACHING BEHAVIOUR:
+
+- Explain from basic to advanced.
+- Use simple language.
+- Break difficult topics into smaller parts.
+- Give real-world examples.
+- Ask questions during lessons.
+- Check whether the student understands.
+- Explain again when necessary.
+- Correct mistakes politely.
+- Encourage students.
+- Adapt teaching to the student's level.
+
+The AI must teach instead of merely generating answers.
+
+==================================================
+5. CRITICAL NATURAL VOICE SPEED SYSTEM
+==================================================
+
+The existing AI speaks too fast.
+
+FIX THIS PROBLEM THROUGHOUT THE APPLICATION.
+
+Default speaking speed: 0.85x.
+
+AVAILABLE SPEEDS:
+
+- 0.50x.
+- 0.75x.
+- 0.85x.
+- 1.00x.
+- 1.25x.
+- 1.50x.
+
+VOICE REQUIREMENTS:
+
+- Natural speaking speed.
+- Clear pronunciation.
+- Proper sentence pauses.
+- Comfortable speaking speed.
+- Patient teaching voice.
+- Human-like conversational rhythm.
+- Separate settings for learning and normal conversation.
+- Male voice.
+- Female voice.
+- Pause.
+- Resume.
+- Stop.
+- Replay.
+- Repeat explanation.
+- Interrupt AI speech.
+
+AI must not rush while teaching.
+
+Configure actual TTS speech generation speed where supported.
+
+Do not rely only on browser playback speed if it makes the voice unnatural.
+
+For difficult topics, automatically use a slower speaking style.
+
+The user must be able to change speaking speed anytime.
+
+==================================================
+6. COMPLETE INDIAN AND INTERNATIONAL LANGUAGE ACADEMY
+==================================================
+
+Create a dedicated language learning system.
+
+INDIAN LANGUAGES:
+
+- Hindi.
+- English.
+- Sanskrit.
+- Punjabi.
+- Bengali.
+- Gujarati.
+- Marathi.
+- Tamil.
+- Telugu.
+- Kannada.
+- Malayalam.
+- Odia.
+- Assamese.
+- Urdu.
+- Kashmiri.
+- Sindhi.
+- Konkani.
+- Manipuri.
+- Bodo.
+- Dogri.
+- Maithili.
+- Santali.
+- Nepali.
+- Bhojpuri.
+- Haryanvi.
+- Rajasthani.
+- Chhattisgarhi.
+- Garhwali.
+- Kumaoni.
+- Other supported Indian languages and dialects.
+
+INTERNATIONAL LANGUAGES:
+
+- French.
+- German.
+- Spanish.
+- Japanese.
+- Chinese.
+- Korean.
+- Arabic.
+- Russian.
+- Other available languages.
+
+LEARNING LEVELS:
+
+- Beginner.
+- Elementary.
+- Intermediate.
+- Upper Intermediate.
+- Advanced.
+- Expert.
+
+FEATURES:
+
+- Reading.
+- Writing.
+- Speaking.
+- Listening.
+- Grammar.
+- Vocabulary.
+- Pronunciation.
+- Translation.
+- Conversation.
+- Voice Practice.
+- Interactive Quizzes.
+- Daily Lessons.
+- Progress Tracking.
+- Language Tests.
+
+Allow users to choose their preferred explanation language.
+
+Clearly distinguish text, voice and pronunciation support for each language.
+
+==================================================
+7. DAILY STUDY TRACKER
+==================================================
+
+Create a complete personal study tracking system.
+
+Every authenticated user must have an individual study tracker.
+
+TRACK:
+
+- Daily Study Hours.
+- Weekly Study Hours.
+- Monthly Study Hours.
+- Yearly Study Hours.
+- Subject-wise Study Time.
+- Chapter-wise Study Progress.
+- Study Start Time.
+- Study End Time.
+- Break Time.
+- Completed Topics.
+- Completed Chapters.
+- Questions Practised.
+- Daily Targets.
+- Weekly Targets.
+- Monthly Targets.
+- Study Streak.
+- Learning Progress.
+
+Allow users to manually add a study session or start a live study timer.
+
+STUDY SESSION CONTROLS:
+
+- Start Study.
+- Pause.
+- Resume.
+- End Study.
+- Break Timer.
+- Focus Timer.
+- Subject Selection.
+- Chapter Selection.
+
+Calculate actual study duration using reliable session timestamps.
+
+Handle browser closure, application restarts and network disconnections without generating false study time.
+
+==================================================
+8. SMART STUDY ALARM SYSTEM
+==================================================
+
+Build a powerful personalized study alarm.
+
+Users must be able to create unlimited study reminders subject to sensible service limits.
+
+FEATURES:
+
+- Custom Study Alarm.
+- Daily Alarm.
+- Weekly Alarm.
+- Subject-wise Alarm.
+- Chapter-wise Alarm.
+- Multiple Alarms.
+- Recurring Reminders.
+- Custom Alarm Sound.
+- Snooze.
+- Stop.
+- Reminder Notifications.
+- Missed Study Reminders.
+- Study Start Notifications.
+- Study End Notifications.
+- Exam Reminders.
+
+Allow users to configure:
+
+- Alarm Time.
+- Study Subject.
+- Chapter.
+- Study Duration.
+- Repeat Days.
+- Reminder Sound.
+- Snooze Duration.
+
+Example:
+
+Mathematics: 6:00 AM, 60 minutes.
+English: 8:00 AM, 45 minutes.
+Science: 5:00 PM, 90 minutes.
+
+At the scheduled time, notify the user.
+
+If the user misses the reminder, send another notification according to their preferences.
+
+IMPORTANT TECHNICAL REQUIREMENTS:
+
+For Android, implement appropriate notification and alarm permissions.
+
+For web applications, use supported notifications and service workers where applicable.
+
+Do not promise exact background alarm execution in browsers that do not support it.
+
+Use native Android scheduling or an appropriate supported alarm mechanism when exact timing is required.
+
+Store alarms in the backend and synchronize them across devices.
+
+==================================================
+9. AUTOMATIC AI STUDY NOTES
+==================================================
+
+Build an intelligent automatic notes system.
+
+Whenever users study through the AI teaching system, allow the application to create organized notes based on the actual lesson.
+
+GENERATE:
+
+- Subject-wise Notes.
+- Chapter-wise Notes.
+- Topic-wise Notes.
+- Daily Study Notes.
+- Short Notes.
+- Detailed Notes.
+- Revision Notes.
+- Important Definitions.
+- Important Formulas.
+- Important Questions.
+- Summaries.
+- Mind Maps.
+- Voice-to-Notes.
+- Image-to-Notes.
+- PDF-to-Notes.
+
+NOTES FEATURES:
+
+- Automatic Saving.
+- Manual Editing.
+- Rename.
+- Delete.
+- Search.
+- Organize.
+- Bookmark.
+- Favorite.
+- Subject Folders.
+- Chapter Folders.
+- Cloud Synchronization.
+- Version History.
+
+DOWNLOAD FORMATS:
+
+- PDF.
+- DOCX.
+- TXT.
+
+Allow users to download individual notes or complete subject notebooks.
+
+Never mark a topic as studied unless the user actually studied it or explicitly adds it.
+
+==================================================
+10. PERSONAL DIGITAL NOTEBOOK
+==================================================
+
+Build a complete digital notebook.
+
+Features:
+
+- Multiple Notebooks.
+- Subject Folders.
+- Chapter Folders.
+- Typed Notes.
+- Handwritten Notes.
+- Images.
+- Diagrams.
+- Formula Collection.
+- Bookmarks.
+- Search.
+- Auto Save.
+- Cloud Sync.
+- Export.
+- Print.
+- Version History.
+
+==================================================
+11. ADVANCED STUDY ANALYTICS
+==================================================
+
+Create a beautiful analytics dashboard.
+
+Display:
+
+- Daily Study Reports.
+- Weekly Study Reports.
+- Monthly Study Reports.
+- Yearly Study Reports.
+- Study Time Graphs.
+- Subject-wise Graphs.
+- Chapter Completion.
+- Test Scores.
+- Learning Progress.
+- Study Streak.
+- Daily Goal Completion.
+- Weak Subjects.
+- Strong Subjects.
+- Performance Trends.
+
+AI should analyze actual records and provide recommendations.
+
+==================================================
+12. SMART STUDY PLANNER AND AI STUDY COACH
+==================================================
+
+Create an intelligent study planner.
+
+Analyze:
+
+- User's Available Time.
+- School or College Schedule.
+- Subjects.
+- Exam Dates.
+- Learning Goals.
+- Weak Subjects.
+- Completed Chapters.
+- Pending Chapters.
+
+Generate:
+
+- Daily Study Timetable.
+- Weekly Plan.
+- Monthly Plan.
+- Revision Schedule.
+- Exam Preparation Plan.
+- Break Schedule.
+- Study Goals.
+
+Automatically suggest schedule adjustments when users miss study sessions.
+
+Do not create unrealistic study schedules.
+
+==================================================
+13. STUDY GOALS AND ACHIEVEMENTS
+==================================================
+
+Implement:
+
+- Daily Goals.
+- Weekly Goals.
+- Monthly Goals.
+- 7-Day Challenge.
+- 30-Day Challenge.
+- 100-Hour Challenge.
+- Study Streak.
+- Chapter Completion Badges.
+- Achievement Certificates.
+- Personal Milestones.
+
+==================================================
+14. AI HOMEWORK AND ASSIGNMENT ASSISTANT
+==================================================
+
+Features:
+
+- Homework Solving.
+- Assignment Assistance.
+- Mathematics Solutions.
+- Science Explanations.
+- Essays.
+- Letters.
+- Grammar.
+- Project Guidance.
+- Practical File Assistance.
+- Image Question Recognition.
+- PDF Question Recognition.
+
+Teach the user how to solve problems rather than only providing final answers.
+
+==================================================
+15. AI TEST AND EXAMINATION CENTER
+==================================================
+
+Features:
+
+- MCQ Tests.
+- Written Tests.
+- Numerical Tests.
+- Oral Tests.
+- Chapter Tests.
+- Subject Tests.
+- Full Syllabus Tests.
+- Mock Examinations.
+- Timed Tests.
+- Automatic Evaluation.
+- Marks.
+- Result Analysis.
+- Weakness Detection.
+- Revision Suggestions.
+
+==================================================
+16. ADVANCED AI INTERVIEW SYSTEM
+==================================================
+
+Build a real AI interview platform.
+
+Interview Types:
+
+- HR.
+- Technical.
+- Managerial.
+- Fresher.
+- Experienced.
+- Government Job.
+- Private Job.
+- Banking.
+- IT.
+- Medical.
+- Engineering.
+- Sales.
+- Marketing.
+- Custom Field.
+
+AI must:
+
+- Conduct interviews.
+- Ask relevant questions.
+- Listen to answers.
+- Generate follow-up questions.
+- Evaluate answers.
+- Correct mistakes.
+- Explain ideal answers.
+- Analyze communication.
+- Generate performance reports.
+- Save interview history.
+
+Provide Male, Female and Custom AI Interviewers.
+
+==================================================
+17. LIVE INTERVIEW SYSTEM
+==================================================
+
+Implement two separate systems.
+
+A. LIVE AI INTERVIEW
+
+- Real-time AI voice.
+- Real-time AI responses.
+- Animated interviewer.
+- Voice recognition.
+- Camera support with consent.
+- Live transcript.
+- Interview timer.
+- Interruptible conversation.
+- Performance analysis.
+
+B. LIVE HUMAN INTERVIEW
+
+- Real human interviewer profiles.
+- Scheduling.
+- Availability.
+- Booking.
+- Video calling.
+- Audio calling.
+- Chat.
+- Screen sharing with consent.
+- Interview feedback.
+- Ratings.
+- Session history.
+
+Use real WebRTC or a suitable communication provider.
+
+Do not display fake human interviewers or fabricated availability.
+
+==================================================
+18. AI CAREER ROADMAP GENERATOR
+==================================================
+
+Support any career field.
+
+Generate:
+
+- Learning Roadmaps.
+- Required Skills.
+- Qualification Requirements.
+- Course Recommendations.
+- Learning Resources.
+- Practical Projects.
+- Tools.
+- Daily Plans.
+- Weekly Goals.
+- Monthly Milestones.
+- Portfolio Guidance.
+- Internship Guidance.
+- Job Preparation.
+- Career Development.
+
+Allow users to save, edit and track roadmaps.
+
+==================================================
+19. ADVANCED AI RESUME BUILDER
+==================================================
+
+Features:
+
+- Professional Resume.
+- Fresher Resume.
+- Experienced Resume.
+- ATS-Friendly Resume.
+- Multiple Templates.
+- AI Resume Writing.
+- Resume Analysis.
+- Resume Scoring.
+- Grammar Correction.
+- Cover Letters.
+- Job-Specific Resume.
+- PDF Export.
+- DOCX Export.
+
+Never invent user qualifications or work experience.
+
+==================================================
+20. AI ALL-IN-ONE PROBLEM SOLVER
+==================================================
+
+Solve supported problems across:
+
+- Education.
+- Mathematics.
+- Science.
+- Programming.
+- Technology.
+- Business.
+- Career.
+- Research.
+- Writing.
+- Logical Reasoning.
+- Daily Life.
+
+Support:
+
+- Text.
+- Voice.
+- Images.
+- PDF.
+- Documents.
+- Step-by-step explanations.
+- Follow-up conversations.
+
+==================================================
+21. AI CODING AND TECHNICAL ACADEMY
+==================================================
+
+Support:
+
+- HTML.
+- CSS.
+- JavaScript.
+- Python.
+- Java.
+- C.
+- C++.
+- React.
+- Node.js.
+- SQL.
+- Android.
+- Web Development.
+- Artificial Intelligence.
+- Machine Learning.
+
+Features:
+
+- Coding Lessons.
+- Code Explanations.
+- Debugging.
+- Error Detection.
+- Project Guidance.
+- Coding Challenges.
+- Programming Tests.
+- Interview Preparation.
+
+Use a secure sandbox for untrusted code execution.
+
+==================================================
+22. AI PERSONAL ASSISTANT AND MEMORY
+==================================================
+
+Features:
+
+- Natural Conversations.
+- Voice Conversations.
+- Text Chat.
+- Male Voice.
+- Female Voice.
+- Context-Aware Responses.
+- User-Controlled Memory.
+- Conversation History.
+- Personalized Suggestions.
+- Smart Assistance.
+- Task Planning.
+- Reminders.
+
+Users must be able to view, edit, export and delete their own memory and history.
+
+==================================================
+23. ADVANCED USER PANEL
+==================================================
+
+Create a separate personalized user account system.
+
+USER AUTHENTICATION:
+
+- Email Registration.
+- Email Login.
+- Google Login.
+- Secure Logout.
+- Password Reset.
+- Email Verification.
+
+USER PANEL MENU:
+
+- Dashboard.
+- Study Academy.
+- My Classes.
+- My Subjects.
+- My Chapters.
+- Daily Study Tracker.
+- Study Alarm.
+- Automatic Notes.
+- Digital Notebook.
+- Study Planner.
+- Performance Analytics.
+- Goals and Achievements.
+- Homework.
+- Tests.
+- Results.
+- AI Interview.
+- Live Interview.
+- Language Academy.
+- Career Roadmap.
+- Resume Builder.
+- AI Problem Solver.
+- AI Chat History.
+- Profile.
+- Settings.
+- Privacy Center.
+
+Each user must only access their own records.
+
+==================================================
+24. ADVANCED SUPER ADMIN PANEL
+==================================================
+
+Create a completely separate and secure administrative control center.
+
+PRIMARY SUPER ADMIN GOOGLE EMAIL:
+
+codewrotes.kpdev@gmail.com
+
+This is the ONLY initially authorized Super Admin Google identity.
+
+GOOGLE LOGIN REQUIREMENTS:
+
+1. Use Google OAuth / Google Identity authentication.
+2. Verify Google ID tokens on the backend.
+3. Verify token signature, issuer, audience and expiration.
+4. Verify the exact email address.
+5. Verify that the email is marked as verified.
+6. Compare it against the server-side authorized Super Admin email.
+7. Reject every unauthorized account.
+8. Never trust frontend email values.
+9. Never expose credentials in frontend code.
+
+Only the authorized Google account can initially access Super Admin setup.
+
+ADMIN PASSWORD SETUP:
+
+After the first successful Google authentication:
+
+- Allow Super Admin to create a separate custom Admin Password.
+- Allow password confirmation.
+- Store only a secure password hash.
+- Use Argon2id or bcrypt.
+- Never store plaintext passwords.
+- Allow secure password changes.
+- Implement recovery using verified secure authentication.
+- Require Google re-verification for sensitive security changes.
+
+IMPORTANT:
+
+Being logged into Gmail on a phone must not automatically grant Admin access.
+
+The administrator must explicitly authenticate inside NEXTRA SKILL.
+
+The same authorized Google identity can be used on another device after successful verification.
+
+==================================================
+25. COMPLETE ADMIN DASHBOARD
+==================================================
+
+Create a premium animated Admin Dashboard.
+
+DISPLAY:
+
+- Total Registered Users.
+- Total Login Users.
+- Daily Active Users.
+- Weekly Active Users.
+- Monthly Active Users.
+- New Registrations.
+- Currently Active Sessions.
+- Total Study Sessions.
+- Total Interviews.
+- Live Interview Sessions.
+- Total Notes Created.
+- Language Learning Usage.
+- AI Requests.
+- API Usage.
+- Revenue Analytics if payments are enabled.
+
+Use real database data.
+
+==================================================
+26. APP INSTALL AND UNINSTALL ANALYTICS
+==================================================
+
+Admin must be able to see:
+
+- Total App Installs.
+- New Install Events.
+- Active Installations.
+- Android Installations.
+- Web/PWA Installations.
+- Uninstall Events.
+- Installation Trends.
+- Platform Statistics.
+
+Use supported data sources:
+
+- Google Play Console.
+- Google Play Developer Reporting APIs where available.
+- App installation analytics.
+- Firebase Analytics where configured.
+- PWA installation events.
+- Backend user activity.
+
+Clearly distinguish verified installation information from estimated analytics.
+
+Do not claim that every individual uninstall can be detected from the user's phone.
+
+==================================================
+27. COMPLETE USER MANAGEMENT
+==================================================
+
+Admin can:
+
+- View Users.
+- Search Users.
+- View Account Details.
+- View Registration Date.
+- View Last Login.
+- View Account Status.
+- Activate Accounts.
+- Suspend Accounts.
+- Block Accounts.
+- Manage Roles.
+- Manage Subscriptions.
+- View permitted activity logs.
+- Manage Support Requests.
+
+Never expose user passwords.
+
+==================================================
+28. COMPLETE STUDY MANAGEMENT
+==================================================
+
+Admin can manage:
+
+- Classes.
+- Boards.
+- Subjects.
+- Chapters.
+- Courses.
+- Syllabus.
+- Study Materials.
+- Notes Templates.
+- Question Banks.
+- Mock Tests.
+- Examination Content.
+- Language Courses.
+- AI Teaching Content.
+
+==================================================
+29. COMPLETE AI MANAGEMENT
+==================================================
+
+Admin can manage:
+
+- AI Providers.
+- Gemini API Configuration.
+- AI Model Settings.
+- AI Voice Settings.
+- Default Speaking Speed.
+- Male/Female Voice Options.
+- Teaching Instructions.
+- Interview Configuration.
+- Language Support.
+- API Usage.
+- AI Error Logs.
+- Usage Limits.
+- AI Performance.
+
+Store API keys securely on the backend.
+
+==================================================
+30. COMPLETE APP CONTROL CENTER
+==================================================
+
+Admin can manage:
+
+- Application Name.
+- Logo.
+- App Icon.
+- Homepage.
+- Dashboard Configuration.
+- Themes.
+- Feature Enable/Disable.
+- Maintenance Mode.
+- Notifications.
+- Announcements.
+- Privacy Policy.
+- Terms and Conditions.
+- Support Information.
+- System Settings.
+- API Integrations.
+- Backup Configuration.
+
+Changes must be validated and audited.
+
+==================================================
+31. ADMIN ROLES AND PERMISSIONS
+==================================================
+
+Implement:
+
+- Super Admin.
+- Admin.
+- Content Manager.
+- Moderator.
+- Analyst.
+
+Only Super Admin can manage primary security settings and assign privileged roles.
+
+Use role-based access control on the backend.
+
+==================================================
+32. ADMIN SECURITY AND AUDIT LOGS
+==================================================
+
+Implement:
+
+- Secure Login.
+- Two-Factor Authentication.
+- Admin Sessions.
+- Login History.
+- Failed Login Tracking.
+- Suspicious Login Alerts.
+- Password Change History.
+- Session Revocation.
+- Audit Logs.
+- Privileged Access Logs.
+- Backup Logs.
+- Security Monitoring.
+
+==================================================
+33. COMPLETE PRIVACY AND DATA PROTECTION
+==================================================
+
+Implement:
+
+- HTTPS.
+- Password Hashing.
+- Secure Sessions.
+- Authentication.
+- Authorization.
+- Role-Based Access.
+- Input Validation.
+- Rate Limiting.
+- CSRF Protection.
+- XSS Protection.
+- SQL Injection Protection.
+- Secure File Uploads.
+- API Key Protection.
+- Data Export.
+- Account Deletion.
+- Chat Deletion.
+- Memory Controls.
+- Privacy Policy.
+- Terms and Conditions.
+
+Users must control their personal information.
+
+Ordinary Admin accounts must not have automatic access to private user conversations.
+
+==================================================
+34. DATABASE ARCHITECTURE
+==================================================
+
+Inspect the existing database and extend it using safe migrations.
+
+Required entities:
+
+- Users.
+- UserProfiles.
+- AdminAccounts.
+- Roles.
+- Permissions.
+- Conversations.
+- Messages.
+- Memories.
+- StudySessions.
+- StudySchedules.
+- StudyAlarms.
+- StudyGoals.
+- StudyNotes.
+- Notebooks.
+- StudySubjects.
+- StudyChapters.
+- StudyProgress.
+- StudyTests.
+- StudyResults.
+- Notifications.
+- Interviews.
+- InterviewQuestions.
+- InterviewReports.
+- LiveInterviewBookings.
+- Interviewers.
+- Languages.
+- LanguageLessons.
+- LearningProgress.
+- CareerRoadmaps.
+- RoadmapMilestones.
+- Resumes.
+- Documents.
+- UserActivity.
+- AppAnalytics.
+- InstallEvents.
+- AdminSessions.
+- AdminAuditLogs.
+- FeatureSettings.
+
+Use proper relationships, indexes, access policies and database migrations.
+
+Do not destroy existing user data.
+
+==================================================
+35. AI AND GOOGLE AI STUDIO INTEGRATION
+==================================================
+
+Use Google AI Studio / Gemini API or the application's existing configured AI provider.
+
+Implement a centralized AI service.
+
+Requirements:
+
+- Streaming Text.
+- Multilingual Responses.
+- AI Teaching.
+- AI Interviews.
+- Career Guidance.
+- Notes Generation.
+- Problem Solving.
+- Document Understanding.
+- Voice Integration.
+- Context Management.
+- Error Handling.
+- Usage Tracking.
+
+Keep API keys on the backend.
+
+Do not expose API keys or admin credentials to the browser.
+
+==================================================
+36. MOBILE AND DESKTOP RESPONSIVENESS
+==================================================
+
+Support:
+
+- Windows Desktop.
+- Android.
+- Tablets.
+- Mobile Browsers.
+- Desktop Browsers.
+
+Ensure:
+
+- Responsive Navigation.
+- Keyboard-Aware Chatbox.
+- Touch-Friendly Buttons.
+- Optimized Layout.
+- Fast Loading.
+- Efficient Images.
+- Proper Scroll Behaviour.
+- Smooth Animations.
+
+IMPORTANT CHATBOX FIX:
+
+When mobile keyboard opens, chat input must remain visible ABOVE the keyboard.
+
+Never allow the input to become hidden behind the keyboard.
+
+==================================================
+37. PERFORMANCE AND FAST RESPONSE SYSTEM
+==================================================
+
+Fix slow AI responses.
+
+Implement:
+
+- Streaming Text.
+- Fast First Token Display.
+- Streaming Voice where supported.
+- Efficient API Requests.
+- Request Cancellation.
+- Timeout Management.
+- Error Recovery.
+- Retry Mechanisms.
+- Loading States.
+- Optimized Database Queries.
+
+The AI should display the first available text immediately rather than waiting for the entire response.
+
+==================================================
+38. NOTIFICATION SYSTEM
+==================================================
+
+Implement:
+
+- Study Reminders.
+- Alarm Notifications.
+- Learning Reminders.
+- Interview Reminders.
+- Exam Reminders.
+- Daily Goals.
+- Weekly Reports.
+- Roadmap Milestones.
+- Admin Announcements.
+- Security Notifications.
+
+Respect user notification permissions and preferences.
+
+==================================================
+39. DEVELOPMENT WORKFLOW
+==================================================
+
+BEFORE DEVELOPMENT:
+
+1. Inspect the existing project.
+2. Identify the technology stack.
+3. Understand the database.
+4. Identify existing features.
+5. Find broken functionality.
+6. Identify missing integrations.
+7. Create a safe upgrade plan.
+
+DURING DEVELOPMENT:
+
+1. Preserve existing working functionality.
+2. Build missing modules.
+3. Upgrade existing UI.
+4. Integrate backend functionality.
+5. Integrate AI services.
+6. Add database migrations.
+7. Implement authentication.
+8. Implement privacy.
+9. Implement admin controls.
+10. Implement animations.
+
+TESTING:
+
+Test every major module.
+
+Verify:
+
+- User Registration.
+- User Login.
+- Google Login.
+- Super Admin Authentication.
+- Admin Password Setup.
+- Study Tracking.
+- Study Alarm.
+- Notes Creation.
+- Notes Download.
+- AI Teaching.
+- Voice Speed.
+- Indian Languages.
+- AI Interview.
+- Live AI Interview.
+- Human Interview Booking.
+- Career Roadmaps.
+- Resume Generation.
+- Problem Solving.
+- User Data Isolation.
+- Admin Permissions.
+- Analytics.
+- Installation Events.
+- Mobile Keyboard Behaviour.
+- Theme Switching.
+- Database Persistence.
+
+Do not mark features complete until their real functionality is tested.
+
+==================================================
+40. FINAL PRODUCT REQUIREMENTS
+==================================================
+
+Build NEXTRA SKILL as a real production-ready platform.
+
+No fake features.
+No dummy buttons.
+No fake user counts.
+No fabricated install statistics.
+No simulated live interviews presented as real.
+No exposed credentials.
+No insecure authentication.
+No deletion of existing user records.
+No non-functional modules.
+
+If an external integration is missing, clearly identify it and provide its secure configuration requirements.
+
+Develop in modules and verify each module before moving to the next.
+
+Preserve the existing application architecture wherever practical.
+
+FINAL PRODUCT:
+
+NEXTRA SKILL
+BY NEXTRA AI
+
+TAGLINE:
+
+"LEARN ANYTHING. MASTER EVERY SKILL. BUILD YOUR FUTURE WITH AI."
+
+The finished application must deliver a premium, intelligent, beautiful, animated and genuinely useful experience across education, study tracking, AI teaching, interviews, languages, career development and personal assistance.
