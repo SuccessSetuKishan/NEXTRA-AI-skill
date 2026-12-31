@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">NEXTRA SKILL</string>
+    <string name="company_name">NEXTRA AI</string>
+    <string name="tagline">Learn. Practice. Perform. Succeed.</string>
+    <string name="sign_in_google">Sign in with Google</string>
+    <string name="sign_out">Sign out</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_academy">Academy</string>
+    <string name="nav_practice">Practice</string>
+    <string name="nav_resume">Resume</string>
+    <string name="nav_profile">Career</string>
+    <string name="disclaimer_interview">Practice scores are AI estimates for learning only — not hiring guarantees or objective employment decisions.</string>
+    <string name="disclaimer_ats">ATS compatibility scores are estimates based on keyword and structure analysis, not actual employer-system results.</string>
+    <string name="disclaimer_facts">AI drafts strictly from facts you provide and confirm. Never invent credentials or employment history.</string>
+    <string name="error_generic">Something went wrong. Please try again.</string>
+    <string name="error_mic_denied">Microphone permission is needed for voice input. You can continue by typing anytime.</string>
+</resources>

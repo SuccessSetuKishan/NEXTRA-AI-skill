@@ -1,0 +1,261 @@
+{
+  "entities": {
+    "UserProfile": {
+      "title": "UserProfile",
+      "description": "Authenticated user profile, learning preferences, streaks, and portfolio visibility.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string", "description": "Owner Firebase Auth UID." },
+        "displayName": { "type": "string", "description": "User display name." },
+        "email": { "type": "string", "description": "Optional user email from Google Sign-In." },
+        "photoUrl": { "type": "string", "description": "Optional local or Google profile picture URI." },
+        "headline": { "type": "string", "description": "Professional headline for career & portfolio." },
+        "bio": { "type": "string", "description": "Short personal introduction." },
+        "explanationLanguage": { "type": "string", "description": "Preferred teaching explanation language." },
+        "targetLanguage": { "type": "string", "description": "Primary language being learned." },
+        "cefrLevel": { "type": "string", "enum": ["A1", "A2", "B1", "B2", "C1", "C2"] },
+        "dailyGoalMinutes": { "type": "integer", "description": "Daily practice target in minutes." },
+        "streakDays": { "type": "integer", "description": "Current learning streak." },
+        "totalMinutes": { "type": "integer", "description": "Cumulative learning minutes." },
+        "lessonsCompleted": { "type": "integer", "description": "Completed Academy lessons." },
+        "interviewsCompleted": { "type": "integer", "description": "Completed practice interviews." },
+        "portfolioPublic": { "type": "boolean", "description": "User-controlled portfolio visibility toggle." },
+        "themeMode": { "type": "string", "enum": ["DARK", "LIGHT", "SYSTEM"] },
+        "reducedMotion": { "type": "boolean", "description": "Accessibility reduced motion preference." },
+        "activeLanguageCharId": { "type": "string", "description": "Selected AI character for language learning." },
+        "activeInterviewCharId": { "type": "string", "description": "Selected AI character for interviews." },
+        "activeChatCharId": { "type": "string", "description": "Selected AI character for conversations." },
+        "planTier": { "type": "string", "enum": ["FREE"], "description": "Current client-initialized plan tier." },
+        "createdAt": { "type": "string", "format": "date-time", "description": "Write with FieldValue.serverTimestamp()." },
+        "updatedAt": { "type": "string", "format": "date-time", "description": "Write with FieldValue.serverTimestamp()." }
+      },
+      "required": ["userId", "displayName", "explanationLanguage", "targetLanguage", "cefrLevel", "dailyGoalMinutes", "streakDays", "totalMinutes", "lessonsCompleted", "interviewsCompleted", "portfolioPublic", "themeMode", "reducedMotion", "createdAt", "updatedAt"]
+    },
+    "AiCharacter": {
+      "title": "AiCharacter",
+      "description": "Custom AI mentor, teacher, interviewer, or conversation partner.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string" },
+        "name": { "type": "string" },
+        "avatarKey": { "type": "string", "enum": ["aria", "kai", "nova"] },
+        "genderLabel": { "type": "string" },
+        "roleType": { "type": "string", "enum": ["LANGUAGE", "INTERVIEW", "CONVERSATION", "CAREER"] },
+        "personality": { "type": "string" },
+        "accent": { "type": "string" },
+        "voicePitch": { "type": "number" },
+        "voiceSpeed": { "type": "number" },
+        "systemPrompt": { "type": "string" },
+        "tagline": { "type": "string" },
+        "favorite": { "type": "boolean" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["userId", "name", "avatarKey", "genderLabel", "roleType", "personality", "accent", "voicePitch", "voiceSpeed", "systemPrompt", "favorite", "createdAt", "updatedAt"]
+    },
+    "LanguageLesson": {
+      "title": "LanguageLesson",
+      "description": "AI-generated structured language lesson and quiz exercise.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string" },
+        "language": { "type": "string" },
+        "explanationLanguage": { "type": "string" },
+        "cefrLevel": { "type": "string" },
+        "topic": { "type": "string" },
+        "word": { "type": "string" },
+        "meaning": { "type": "string" },
+        "pronunciation": { "type": "string" },
+        "exampleSentence": { "type": "string" },
+        "exampleMeaning": { "type": "string" },
+        "explanation": { "type": "string" },
+        "gentleTip": { "type": "string" },
+        "quizQuestion": { "type": "string" },
+        "quizOptions": { "type": "array" },
+        "quizAnswerIndex": { "type": "integer" },
+        "completed": { "type": "boolean" },
+        "score": { "type": "integer" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["userId", "language", "explanationLanguage", "cefrLevel", "topic", "word", "meaning", "pronunciation", "exampleSentence", "exampleMeaning", "explanation", "gentleTip", "quizQuestion", "quizOptions", "quizAnswerIndex", "completed", "score", "createdAt", "updatedAt"]
+    },
+    "ConversationThread": {
+      "title": "ConversationThread",
+      "description": "Natural AI conversation thread metadata.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string" },
+        "title": { "type": "string" },
+        "characterId": { "type": "string" },
+        "characterName": { "type": "string" },
+        "scenario": { "type": "string" },
+        "language": { "type": "string" },
+        "messageCount": { "type": "integer" },
+        "summary": { "type": "string" },
+        "lastMessagePreview": { "type": "string" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["userId", "title", "characterId", "characterName", "scenario", "language", "messageCount", "createdAt", "updatedAt"]
+    },
+    "ChatMessageDoc": {
+      "title": "ChatMessageDoc",
+      "description": "Message stored inside a user conversation thread.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string" },
+        "sender": { "type": "string", "enum": ["USER", "AI"] },
+        "text": { "type": "string" },
+        "correctionNote": { "type": "string" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["userId", "sender", "text", "createdAt"]
+    },
+    "InterviewSessionDoc": {
+      "title": "InterviewSessionDoc",
+      "description": "AI interview practice session and estimated evaluation report.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string" },
+        "roleTitle": { "type": "string" },
+        "category": { "type": "string" },
+        "interviewType": { "type": "string" },
+        "difficulty": { "type": "string" },
+        "durationMinutes": { "type": "integer" },
+        "status": { "type": "string", "enum": ["ACTIVE", "COMPLETED"] },
+        "recordingConsent": { "type": "boolean" },
+        "characterName": { "type": "string" },
+        "transcript": { "type": "string" },
+        "jobDescription": { "type": "string" },
+        "estimatedScore": { "type": "integer" },
+        "strengths": { "type": "array" },
+        "weaknesses": { "type": "array" },
+        "missingPoints": { "type": "array" },
+        "improvedAnswers": { "type": "string" },
+        "roadmap": { "type": "string" },
+        "questionFeedback": { "type": "string" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["userId", "roleTitle", "category", "interviewType", "difficulty", "durationMinutes", "status", "recordingConsent", "characterName", "transcript", "estimatedScore", "createdAt", "updatedAt"]
+    },
+    "ResumeDoc": {
+      "title": "ResumeDoc",
+      "description": "Editable resume version and estimated ATS analysis results.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string" },
+        "title": { "type": "string" },
+        "templateId": { "type": "string" },
+        "fullName": { "type": "string" },
+        "headline": { "type": "string" },
+        "email": { "type": "string" },
+        "phone": { "type": "string" },
+        "location": { "type": "string" },
+        "website": { "type": "string" },
+        "summary": { "type": "string" },
+        "education": { "type": "string" },
+        "experience": { "type": "string" },
+        "skills": { "type": "string" },
+        "projects": { "type": "string" },
+        "certifications": { "type": "string" },
+        "languages": { "type": "string" },
+        "atsScore": { "type": "integer" },
+        "atsSummary": { "type": "string" },
+        "atsMatchedKeywords": { "type": "array" },
+        "atsMissingKeywords": { "type": "array" },
+        "lastJobDescription": { "type": "string" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["userId", "title", "templateId", "fullName", "headline", "email", "phone", "location", "summary", "education", "experience", "skills", "projects", "certifications", "languages", "createdAt", "updatedAt"]
+    },
+    "StudioDocument": {
+      "title": "StudioDocument",
+      "description": "AI Document Studio draft generated from user-confirmed facts.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string" },
+        "docType": { "type": "string" },
+        "title": { "type": "string" },
+        "content": { "type": "string" },
+        "factsInput": { "type": "string" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["userId", "docType", "title", "content", "factsInput", "createdAt", "updatedAt"]
+    },
+    "CareerGoal": {
+      "title": "CareerGoal",
+      "description": "Personalized career coach goal and roadmap milestone.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string" },
+        "title": { "type": "string" },
+        "category": { "type": "string" },
+        "targetTimeline": { "type": "string" },
+        "progressPercent": { "type": "integer" },
+        "completed": { "type": "boolean" },
+        "notes": { "type": "string" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["userId", "title", "category", "targetTimeline", "progressPercent", "completed", "createdAt", "updatedAt"]
+    },
+    "UsageLog": {
+      "title": "UsageLog",
+      "description": "Transparent client-recorded AI usage event for user accounting.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string" },
+        "feature": { "type": "string" },
+        "modelName": { "type": "string" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["userId", "feature", "modelName", "createdAt"]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": { "$ref": "#/entities/UserProfile" },
+      "description": "User profile, preferences, streaks, and PII isolated strictly to the owner."
+    },
+    "/users/{userId}/characters/{characterId}": {
+      "schema": { "$ref": "#/entities/AiCharacter" },
+      "description": "User's saved and customized AI characters."
+    },
+    "/users/{userId}/lessons/{lessonId}": {
+      "schema": { "$ref": "#/entities/LanguageLesson" },
+      "description": "User's language learning lessons and quiz progress."
+    },
+    "/users/{userId}/conversations/{conversationId}": {
+      "schema": { "$ref": "#/entities/ConversationThread" },
+      "description": "User's natural conversation threads."
+    },
+    "/users/{userId}/conversations/{conversationId}/messages/{messageId}": {
+      "schema": { "$ref": "#/entities/ChatMessageDoc" },
+      "description": "Scalable message history inside a conversation thread."
+    },
+    "/users/{userId}/interviews/{interviewId}": {
+      "schema": { "$ref": "#/entities/InterviewSessionDoc" },
+      "description": "User's AI interview sessions, transcripts, and evaluation reports."
+    },
+    "/users/{userId}/resumes/{resumeId}": {
+      "schema": { "$ref": "#/entities/ResumeDoc" },
+      "description": "User's resume versions and ATS estimates."
+    },
+    "/users/{userId}/documents/{documentId}": {
+      "schema": { "$ref": "#/entities/StudioDocument" },
+      "description": "User's generated professional documents."
+    },
+    "/users/{userId}/goals/{goalId}": {
+      "schema": { "$ref": "#/entities/CareerGoal" },
+      "description": "User's career coach goals and roadmaps."
+    },
+    "/users/{userId}/usage/{usageId}": {
+      "schema": { "$ref": "#/entities/UsageLog" },
+      "description": "Transparent usage log entries for user AI requests."
+    }
+  }
+}

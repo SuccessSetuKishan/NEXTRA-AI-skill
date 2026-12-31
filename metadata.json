@@ -1,0 +1,6 @@
+{
+  "name": "NEXTRA SKILL",
+  "description": "AI-powered learning, interview practice, resume building, natural conversation, and career development platform by NEXTRA AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

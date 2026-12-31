@@ -1,0 +1,488 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // Global default-deny safety net
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    // --- Hardened Global Primitives ---
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isOwner(userId) {
+      return isSignedIn() && request.auth.uid == userId;
+    }
+
+    function isValidId(id) {
+      return id is string && id.size() >= 1 && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-]+$');
+    }
+
+    function incoming() {
+      return request.resource.data;
+    }
+
+    function existing() {
+      return resource.data;
+    }
+
+    function isValidString(val, minLen, maxLen) {
+      return val is string && val.size() >= minLen && val.size() <= maxLen;
+    }
+
+    function isOptionalString(data, key, maxLen) {
+      return !(key in data) || (data[key] is string && data[key].size() <= maxLen);
+    }
+
+    function isOptionalStringList(data, key, maxSize) {
+      return !(key in data) || (
+        data[key] is list &&
+        data[key].size() <= maxSize &&
+        (data[key].size() == 0 || data[key][0] is string)
+      );
+    }
+
+    function isValidTimestamp(val) {
+      return val is timestamp && val <= request.time;
+    }
+
+    // --- Entity Validation Helpers ---
+    function isValidUserProfile(data, userId) {
+      return data.userId == userId &&
+        isValidString(data.displayName, 1, 100) &&
+        isOptionalString(data, 'email', 160) &&
+        isOptionalString(data, 'photoUrl', 1000) &&
+        isOptionalString(data, 'headline', 160) &&
+        isOptionalString(data, 'bio', 1000) &&
+        isValidString(data.explanationLanguage, 1, 60) &&
+        isValidString(data.targetLanguage, 1, 60) &&
+        data.cefrLevel in ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'] &&
+        data.dailyGoalMinutes is int && data.dailyGoalMinutes >= 5 && data.dailyGoalMinutes <= 240 &&
+        data.streakDays is int && data.streakDays >= 0 && data.streakDays <= 10000 &&
+        data.totalMinutes is int && data.totalMinutes >= 0 && data.totalMinutes <= 1000000 &&
+        data.lessonsCompleted is int && data.lessonsCompleted >= 0 && data.lessonsCompleted <= 100000 &&
+        data.interviewsCompleted is int && data.interviewsCompleted >= 0 && data.interviewsCompleted <= 100000 &&
+        data.portfolioPublic is bool &&
+        data.themeMode in ['DARK', 'LIGHT', 'SYSTEM'] &&
+        data.reducedMotion is bool &&
+        isOptionalString(data, 'activeLanguageCharId', 128) &&
+        isOptionalString(data, 'activeInterviewCharId', 128) &&
+        isOptionalString(data, 'activeChatCharId', 128) &&
+        (!('planTier' in data) || data.planTier == 'FREE') &&
+        isValidTimestamp(data.createdAt) &&
+        isValidTimestamp(data.updatedAt);
+    }
+
+    function isValidCharacter(data, userId) {
+      return data.userId == userId &&
+        isValidString(data.name, 1, 60) &&
+        data.avatarKey in ['aria', 'kai', 'nova'] &&
+        isValidString(data.genderLabel, 1, 40) &&
+        data.roleType in ['LANGUAGE', 'INTERVIEW', 'CONVERSATION', 'CAREER'] &&
+        isValidString(data.personality, 1, 60) &&
+        isValidString(data.accent, 1, 60) &&
+        data.voicePitch is number && data.voicePitch >= 0.5 && data.voicePitch <= 2.0 &&
+        data.voiceSpeed is number && data.voiceSpeed >= 0.5 && data.voiceSpeed <= 2.0 &&
+        isValidString(data.systemPrompt, 1, 1500) &&
+        isOptionalString(data, 'tagline', 160) &&
+        data.favorite is bool &&
+        isValidTimestamp(data.createdAt) &&
+        isValidTimestamp(data.updatedAt);
+    }
+
+    function isValidLesson(data, userId) {
+      return data.userId == userId &&
+        isValidString(data.language, 1, 60) &&
+        isValidString(data.explanationLanguage, 1, 60) &&
+        isValidString(data.cefrLevel, 1, 30) &&
+        isValidString(data.topic, 1, 120) &&
+        isValidString(data.word, 1, 120) &&
+        isValidString(data.meaning, 1, 300) &&
+        isValidString(data.pronunciation, 1, 160) &&
+        isValidString(data.exampleSentence, 1, 400) &&
+        isValidString(data.exampleMeaning, 1, 400) &&
+        isValidString(data.explanation, 1, 2000) &&
+        isValidString(data.gentleTip, 0, 600) &&
+        isValidString(data.quizQuestion, 1, 400) &&
+        data.quizOptions is list && data.quizOptions.size() >= 2 && data.quizOptions.size() <= 6 &&
+        data.quizOptions[0] is string &&
+        data.quizAnswerIndex is int && data.quizAnswerIndex >= 0 && data.quizAnswerIndex < data.quizOptions.size() &&
+        data.completed is bool &&
+        data.score is int && data.score >= 0 && data.score <= 100 &&
+        isValidTimestamp(data.createdAt) &&
+        isValidTimestamp(data.updatedAt);
+    }
+
+    function isValidConversation(data, userId) {
+      return data.userId == userId &&
+        isValidString(data.title, 1, 120) &&
+        isValidString(data.characterId, 1, 128) &&
+        isValidString(data.characterName, 1, 60) &&
+        isValidString(data.scenario, 1, 120) &&
+        isValidString(data.language, 1, 60) &&
+        data.messageCount is int && data.messageCount >= 0 && data.messageCount <= 100000 &&
+        isOptionalString(data, 'summary', 2000) &&
+        isOptionalString(data, 'lastMessagePreview', 300) &&
+        isValidTimestamp(data.createdAt) &&
+        isValidTimestamp(data.updatedAt);
+    }
+
+    function isValidMessage(data, userId) {
+      return data.userId == userId &&
+        data.sender in ['USER', 'AI'] &&
+        isValidString(data.text, 1, 12000) &&
+        isOptionalString(data, 'correctionNote', 2000) &&
+        isValidTimestamp(data.createdAt);
+    }
+
+    function isValidInterview(data, userId) {
+      return data.userId == userId &&
+        isValidString(data.roleTitle, 1, 120) &&
+        isValidString(data.category, 1, 80) &&
+        isValidString(data.interviewType, 1, 80) &&
+        isValidString(data.difficulty, 1, 40) &&
+        data.durationMinutes is int && data.durationMinutes >= 5 && data.durationMinutes <= 120 &&
+        data.status in ['ACTIVE', 'COMPLETED'] &&
+        data.recordingConsent is bool &&
+        isValidString(data.characterName, 1, 60) &&
+        isValidString(data.transcript, 0, 50000) &&
+        isOptionalString(data, 'jobDescription', 10000) &&
+        data.estimatedScore is int && data.estimatedScore >= 0 && data.estimatedScore <= 100 &&
+        isOptionalStringList(data, 'strengths', 15) &&
+        isOptionalStringList(data, 'weaknesses', 15) &&
+        isOptionalStringList(data, 'missingPoints', 15) &&
+        isOptionalString(data, 'improvedAnswers', 12000) &&
+        isOptionalString(data, 'roadmap', 6000) &&
+        isOptionalString(data, 'questionFeedback', 12000) &&
+        isValidTimestamp(data.createdAt) &&
+        isValidTimestamp(data.updatedAt);
+    }
+
+    function isValidResume(data, userId) {
+      return data.userId == userId &&
+        isValidString(data.title, 1, 120) &&
+        isValidString(data.templateId, 1, 60) &&
+        isValidString(data.fullName, 0, 120) &&
+        isValidString(data.headline, 0, 160) &&
+        isValidString(data.email, 0, 160) &&
+        isValidString(data.phone, 0, 60) &&
+        isValidString(data.location, 0, 120) &&
+        isOptionalString(data, 'website', 240) &&
+        isValidString(data.summary, 0, 3000) &&
+        isValidString(data.education, 0, 5000) &&
+        isValidString(data.experience, 0, 12000) &&
+        isValidString(data.skills, 0, 3000) &&
+        isValidString(data.projects, 0, 6000) &&
+        isValidString(data.certifications, 0, 3000) &&
+        isValidString(data.languages, 0, 1000) &&
+        (!('atsScore' in data) || (data.atsScore is int && data.atsScore >= 0 && data.atsScore <= 100)) &&
+        isOptionalString(data, 'atsSummary', 4000) &&
+        isOptionalStringList(data, 'atsMatchedKeywords', 40) &&
+        isOptionalStringList(data, 'atsMissingKeywords', 40) &&
+        isOptionalString(data, 'lastJobDescription', 10000) &&
+        isValidTimestamp(data.createdAt) &&
+        isValidTimestamp(data.updatedAt);
+    }
+
+    function isValidDocument(data, userId) {
+      return data.userId == userId &&
+        isValidString(data.docType, 1, 80) &&
+        isValidString(data.title, 1, 160) &&
+        isValidString(data.content, 0, 25000) &&
+        isValidString(data.factsInput, 0, 8000) &&
+        isValidTimestamp(data.createdAt) &&
+        isValidTimestamp(data.updatedAt);
+    }
+
+    function isValidGoal(data, userId) {
+      return data.userId == userId &&
+        isValidString(data.title, 1, 140) &&
+        isValidString(data.category, 1, 60) &&
+        isValidString(data.targetTimeline, 1, 60) &&
+        data.progressPercent is int && data.progressPercent >= 0 && data.progressPercent <= 100 &&
+        data.completed is bool &&
+        isOptionalString(data, 'notes', 2000) &&
+        isValidTimestamp(data.createdAt) &&
+        isValidTimestamp(data.updatedAt);
+    }
+
+    function isValidUsageLog(data, userId) {
+      return data.userId == userId &&
+        isValidString(data.feature, 1, 80) &&
+        isValidString(data.modelName, 1, 80) &&
+        isValidTimestamp(data.createdAt);
+    }
+
+    // --- Collection Rules (Strict Multi-Tenant User Isolation) ---
+    match /users/{userId} {
+      allow get: if isOwner(userId) && isValidId(userId);
+      allow list: if false;
+
+      allow create: if isOwner(userId) && isValidId(userId) &&
+        incoming().keys().hasAll([
+          'userId', 'displayName', 'explanationLanguage', 'targetLanguage', 'cefrLevel',
+          'dailyGoalMinutes', 'streakDays', 'totalMinutes', 'lessonsCompleted',
+          'interviewsCompleted', 'portfolioPublic', 'themeMode', 'reducedMotion',
+          'createdAt', 'updatedAt'
+        ]) &&
+        incoming().keys().hasOnly([
+          'userId', 'displayName', 'email', 'photoUrl', 'headline', 'bio',
+          'explanationLanguage', 'targetLanguage', 'cefrLevel', 'dailyGoalMinutes',
+          'streakDays', 'totalMinutes', 'lessonsCompleted', 'interviewsCompleted',
+          'portfolioPublic', 'themeMode', 'reducedMotion',
+          'activeLanguageCharId', 'activeInterviewCharId', 'activeChatCharId',
+          'planTier', 'createdAt', 'updatedAt'
+        ]) &&
+        isValidUserProfile(incoming(), userId);
+
+      allow update: if isOwner(userId) && isValidId(userId) &&
+        isValidUserProfile(incoming(), userId) &&
+        incoming().userId == existing().userId &&
+        incoming().createdAt == existing().createdAt &&
+        (!('planTier' in incoming()) || !('planTier' in existing()) || incoming().planTier == existing().planTier) &&
+        incoming().diff(existing()).affectedKeys().hasOnly([
+          'displayName', 'email', 'photoUrl', 'headline', 'bio',
+          'explanationLanguage', 'targetLanguage', 'cefrLevel', 'dailyGoalMinutes',
+          'streakDays', 'totalMinutes', 'lessonsCompleted', 'interviewsCompleted',
+          'portfolioPublic', 'themeMode', 'reducedMotion',
+          'activeLanguageCharId', 'activeInterviewCharId', 'activeChatCharId',
+          'updatedAt'
+        ]);
+
+      allow delete: if isOwner(userId) && isValidId(userId);
+
+      match /characters/{characterId} {
+        allow get: if isOwner(userId) && isValidId(characterId);
+        allow list: if isOwner(userId);
+
+        allow create: if isOwner(userId) && isValidId(characterId) &&
+          incoming().keys().hasAll([
+            'userId', 'name', 'avatarKey', 'genderLabel', 'roleType', 'personality',
+            'accent', 'voicePitch', 'voiceSpeed', 'systemPrompt', 'favorite',
+            'createdAt', 'updatedAt'
+          ]) &&
+          incoming().keys().hasOnly([
+            'userId', 'name', 'avatarKey', 'genderLabel', 'roleType', 'personality',
+            'accent', 'voicePitch', 'voiceSpeed', 'systemPrompt', 'tagline',
+            'favorite', 'createdAt', 'updatedAt'
+          ]) &&
+          isValidCharacter(incoming(), userId);
+
+        allow update: if isOwner(userId) && isValidId(characterId) &&
+          isValidCharacter(incoming(), userId) &&
+          incoming().userId == existing().userId &&
+          incoming().createdAt == existing().createdAt &&
+          incoming().diff(existing()).affectedKeys().hasOnly([
+            'name', 'avatarKey', 'genderLabel', 'roleType', 'personality',
+            'accent', 'voicePitch', 'voiceSpeed', 'systemPrompt', 'tagline',
+            'favorite', 'updatedAt'
+          ]);
+
+        allow delete: if isOwner(userId) && isValidId(characterId);
+      }
+
+      match /lessons/{lessonId} {
+        allow get: if isOwner(userId) && isValidId(lessonId);
+        allow list: if isOwner(userId);
+
+        allow create: if isOwner(userId) && isValidId(lessonId) &&
+          incoming().keys().hasAll([
+            'userId', 'language', 'explanationLanguage', 'cefrLevel', 'topic',
+            'word', 'meaning', 'pronunciation', 'exampleSentence', 'exampleMeaning',
+            'explanation', 'gentleTip', 'quizQuestion', 'quizOptions',
+            'quizAnswerIndex', 'completed', 'score', 'createdAt', 'updatedAt'
+          ]) &&
+          incoming().keys().hasOnly([
+            'userId', 'language', 'explanationLanguage', 'cefrLevel', 'topic',
+            'word', 'meaning', 'pronunciation', 'exampleSentence', 'exampleMeaning',
+            'explanation', 'gentleTip', 'quizQuestion', 'quizOptions',
+            'quizAnswerIndex', 'completed', 'score', 'createdAt', 'updatedAt'
+          ]) &&
+          isValidLesson(incoming(), userId);
+
+        allow update: if isOwner(userId) && isValidId(lessonId) &&
+          isValidLesson(incoming(), userId) &&
+          incoming().userId == existing().userId &&
+          incoming().createdAt == existing().createdAt &&
+          incoming().diff(existing()).affectedKeys().hasOnly(['completed', 'score', 'updatedAt']);
+
+        allow delete: if isOwner(userId) && isValidId(lessonId);
+      }
+
+      match /conversations/{conversationId} {
+        allow get: if isOwner(userId) && isValidId(conversationId);
+        allow list: if isOwner(userId);
+
+        allow create: if isOwner(userId) && isValidId(conversationId) &&
+          incoming().keys().hasAll([
+            'userId', 'title', 'characterId', 'characterName', 'scenario',
+            'language', 'messageCount', 'createdAt', 'updatedAt'
+          ]) &&
+          incoming().keys().hasOnly([
+            'userId', 'title', 'characterId', 'characterName', 'scenario',
+            'language', 'messageCount', 'summary', 'lastMessagePreview',
+            'createdAt', 'updatedAt'
+          ]) &&
+          isValidConversation(incoming(), userId);
+
+        allow update: if isOwner(userId) && isValidId(conversationId) &&
+          isValidConversation(incoming(), userId) &&
+          incoming().userId == existing().userId &&
+          incoming().createdAt == existing().createdAt &&
+          incoming().diff(existing()).affectedKeys().hasOnly([
+            'title', 'messageCount', 'summary', 'lastMessagePreview', 'updatedAt'
+          ]);
+
+        allow delete: if isOwner(userId) && isValidId(conversationId);
+
+        match /messages/{messageId} {
+          allow get: if isOwner(userId) && isValidId(conversationId) && isValidId(messageId);
+          allow list: if isOwner(userId) && isValidId(conversationId);
+
+          allow create: if isOwner(userId) && isValidId(conversationId) && isValidId(messageId) &&
+            incoming().keys().hasAll(['userId', 'sender', 'text', 'createdAt']) &&
+            incoming().keys().hasOnly(['userId', 'sender', 'text', 'correctionNote', 'createdAt']) &&
+            isValidMessage(incoming(), userId) &&
+            exists(/databases/$(database)/documents/users/$(userId)/conversations/$(conversationId));
+
+          allow update: if false;
+          allow delete: if isOwner(userId) && isValidId(conversationId) && isValidId(messageId);
+        }
+      }
+
+      match /interviews/{interviewId} {
+        allow get: if isOwner(userId) && isValidId(interviewId);
+        allow list: if isOwner(userId);
+
+        allow create: if isOwner(userId) && isValidId(interviewId) &&
+          incoming().keys().hasAll([
+            'userId', 'roleTitle', 'category', 'interviewType', 'difficulty',
+            'durationMinutes', 'status', 'recordingConsent', 'characterName',
+            'transcript', 'estimatedScore', 'createdAt', 'updatedAt'
+          ]) &&
+          incoming().keys().hasOnly([
+            'userId', 'roleTitle', 'category', 'interviewType', 'difficulty',
+            'durationMinutes', 'status', 'recordingConsent', 'characterName',
+            'transcript', 'jobDescription', 'estimatedScore',
+            'strengths', 'weaknesses', 'missingPoints', 'improvedAnswers',
+            'roadmap', 'questionFeedback', 'createdAt', 'updatedAt'
+          ]) &&
+          isValidInterview(incoming(), userId);
+
+        allow update: if isOwner(userId) && isValidId(interviewId) &&
+          isValidInterview(incoming(), userId) &&
+          existing().status == 'ACTIVE' &&
+          incoming().userId == existing().userId &&
+          incoming().createdAt == existing().createdAt &&
+          incoming().diff(existing()).affectedKeys().hasOnly([
+            'status', 'transcript', 'estimatedScore', 'strengths', 'weaknesses',
+            'missingPoints', 'improvedAnswers', 'roadmap', 'questionFeedback',
+            'updatedAt'
+          ]);
+
+        allow delete: if isOwner(userId) && isValidId(interviewId);
+      }
+
+      match /resumes/{resumeId} {
+        allow get: if isOwner(userId) && isValidId(resumeId);
+        allow list: if isOwner(userId);
+
+        allow create: if isOwner(userId) && isValidId(resumeId) &&
+          incoming().keys().hasAll([
+            'userId', 'title', 'templateId', 'fullName', 'headline', 'email',
+            'phone', 'location', 'summary', 'education', 'experience', 'skills',
+            'projects', 'certifications', 'languages', 'createdAt', 'updatedAt'
+          ]) &&
+          incoming().keys().hasOnly([
+            'userId', 'title', 'templateId', 'fullName', 'headline', 'email',
+            'phone', 'location', 'website', 'summary', 'education', 'experience',
+            'skills', 'projects', 'certifications', 'languages',
+            'atsScore', 'atsSummary', 'atsMatchedKeywords', 'atsMissingKeywords',
+            'lastJobDescription', 'createdAt', 'updatedAt'
+          ]) &&
+          isValidResume(incoming(), userId);
+
+        allow update: if isOwner(userId) && isValidId(resumeId) &&
+          isValidResume(incoming(), userId) &&
+          incoming().userId == existing().userId &&
+          incoming().createdAt == existing().createdAt &&
+          incoming().diff(existing()).affectedKeys().hasOnly([
+            'title', 'templateId', 'fullName', 'headline', 'email', 'phone',
+            'location', 'website', 'summary', 'education', 'experience', 'skills',
+            'projects', 'certifications', 'languages',
+            'atsScore', 'atsSummary', 'atsMatchedKeywords', 'atsMissingKeywords',
+            'lastJobDescription', 'updatedAt'
+          ]);
+
+        allow delete: if isOwner(userId) && isValidId(resumeId);
+      }
+
+      match /documents/{documentId} {
+        allow get: if isOwner(userId) && isValidId(documentId);
+        allow list: if isOwner(userId);
+
+        allow create: if isOwner(userId) && isValidId(documentId) &&
+          incoming().keys().hasAll([
+            'userId', 'docType', 'title', 'content', 'factsInput', 'createdAt', 'updatedAt'
+          ]) &&
+          incoming().keys().hasOnly([
+            'userId', 'docType', 'title', 'content', 'factsInput', 'createdAt', 'updatedAt'
+          ]) &&
+          isValidDocument(incoming(), userId);
+
+        allow update: if isOwner(userId) && isValidId(documentId) &&
+          isValidDocument(incoming(), userId) &&
+          incoming().userId == existing().userId &&
+          incoming().createdAt == existing().createdAt &&
+          incoming().diff(existing()).affectedKeys().hasOnly([
+            'docType', 'title', 'content', 'factsInput', 'updatedAt'
+          ]);
+
+        allow delete: if isOwner(userId) && isValidId(documentId);
+      }
+
+      match /goals/{goalId} {
+        allow get: if isOwner(userId) && isValidId(goalId);
+        allow list: if isOwner(userId);
+
+        allow create: if isOwner(userId) && isValidId(goalId) &&
+          incoming().keys().hasAll([
+            'userId', 'title', 'category', 'targetTimeline', 'progressPercent',
+            'completed', 'createdAt', 'updatedAt'
+          ]) &&
+          incoming().keys().hasOnly([
+            'userId', 'title', 'category', 'targetTimeline', 'progressPercent',
+            'completed', 'notes', 'createdAt', 'updatedAt'
+          ]) &&
+          isValidGoal(incoming(), userId);
+
+        allow update: if isOwner(userId) && isValidId(goalId) &&
+          isValidGoal(incoming(), userId) &&
+          incoming().userId == existing().userId &&
+          incoming().createdAt == existing().createdAt &&
+          incoming().diff(existing()).affectedKeys().hasOnly([
+            'title', 'category', 'targetTimeline', 'progressPercent',
+            'completed', 'notes', 'updatedAt'
+          ]);
+
+        allow delete: if isOwner(userId) && isValidId(goalId);
+      }
+
+      match /usage/{usageId} {
+        allow get: if isOwner(userId) && isValidId(usageId);
+        allow list: if isOwner(userId);
+
+        allow create: if isOwner(userId) && isValidId(usageId) &&
+          incoming().keys().hasAll(['userId', 'feature', 'modelName', 'createdAt']) &&
+          incoming().keys().hasOnly(['userId', 'feature', 'modelName', 'createdAt']) &&
+          isValidUsageLog(incoming(), userId);
+
+        allow update: if false;
+        allow delete: if isOwner(userId) && isValidId(usageId);
+      }
+    }
+  }
+}

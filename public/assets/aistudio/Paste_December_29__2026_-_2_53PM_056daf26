@@ -1,0 +1,1133 @@
+# NEXTRA SKILL – ULTIMATE MASTER DEVELOPMENT PROMPT 2.0
+## BY NEXTRA AI
+### FULL ANIMATED AI INTERVIEW, LANGUAGE LEARNING & CAREER DEVELOPMENT ECOSYSTEM
+
+You are an elite team of senior software engineers, AI architects, full-stack developers, 3D designers, animation engineers, GPU rendering specialists, UI/UX designers, voice AI engineers, backend developers, and mobile application developers.
+
+Your mission is to build a complete, production-ready, advanced AI ecosystem named NEXTRA SKILL.
+
+IMPORTANT: This project must include THREE major deliverables:
+
+1. NEXTRA SKILL Website.
+2. NEXTRA SKILL Windows Desktop Application.
+3. NEXTRA SKILL Android Application.
+
+All three products must use the same core backend, user accounts, AI services, and synchronized user data.
+
+This must be a REAL WORKING PRODUCT, not a visual demo, frontend prototype, static website, or incomplete application.
+
+==================================================
+01. PROJECT IDENTITY
+==================================================
+
+Product Name: NEXTRA SKILL
+
+Company: NEXTRA AI
+
+Tagline:
+"Your AI-Powered Journey to Success."
+
+Product Category:
+All-in-One AI Interview, Education, Language Learning, Resume Building and Career Development Platform.
+
+Supported Platforms:
+- Windows 10 and Windows 11.
+- Android phones and tablets.
+- Modern desktop and mobile browsers.
+
+Core Mission:
+
+NEXTRA SKILL must prepare users for interviews in any professional field, teach different languages, generate professional resumes, identify knowledge gaps, and create intelligent personalized study plans.
+
+The platform should work as a combination of:
+
+- AI Personal Interviewer.
+- AI Male Teacher.
+- AI Female Teacher.
+- AI Language Teacher.
+- AI Resume Builder.
+- AI Career Counselor.
+- AI Study Coach.
+- AI Communication Trainer.
+- AI Knowledge Assistant.
+- AI Performance Analyst.
+
+==================================================
+02. EXTREME PREMIUM ANIMATED DESIGN SYSTEM
+==================================================
+
+THIS IS A CRITICAL REQUIREMENT.
+
+The entire NEXTRA SKILL ecosystem must have an extremely premium, modern, futuristic, fully animated and visually impressive interface.
+
+Do not build an ordinary dashboard.
+
+Create an advanced next-generation AI interface with professional motion design.
+
+VISUAL DESIGN:
+
+- Premium futuristic UI.
+- Advanced 3D interface elements.
+- Smooth animated gradients.
+- Glassmorphism.
+- Neumorphism where appropriate.
+- Depth-based visual layers.
+- Floating 3D elements.
+- Animated AI backgrounds.
+- Beautiful lighting effects.
+- Professional shadows.
+- Neon highlights.
+- Dynamic backgrounds.
+- Smooth card transitions.
+- Interactive visual elements.
+- Cinematic page transitions.
+- Premium hover animations.
+- Animated buttons.
+- Beautiful loading animations.
+- Modern navigation animations.
+- Animated charts.
+- Interactive 3D illustrations.
+- Real-time AI visual feedback.
+
+==================================================
+03. FULL GPU ACCELERATED GRAPHICS ENGINE
+==================================================
+
+Implement GPU-accelerated rendering wherever supported.
+
+Use modern rendering technologies:
+
+- WebGL2.
+- WebGPU where supported and beneficial.
+- Three.js.
+- React Three Fiber where suitable.
+- CSS transforms.
+- CSS animations.
+- Framer Motion.
+- Canvas-based visualizations where appropriate.
+
+GPU REQUIREMENTS:
+
+- Hardware-accelerated rendering.
+- GPU-powered 3D animations.
+- Smooth transitions.
+- Efficient rendering.
+- Optimized particle systems.
+- Real-time waveform animations.
+- Dynamic 3D backgrounds.
+- Animated lighting.
+- Interactive 3D objects.
+- GPU-friendly visual effects.
+
+PERFORMANCE REQUIREMENTS:
+
+Do not overload the GPU.
+
+Implement:
+- Automatic graphics quality detection.
+- High, Medium and Low graphics modes.
+- Frame-rate optimization.
+- Adaptive animation quality.
+- Lazy loading of 3D assets.
+- Efficient texture management.
+- Efficient memory management.
+- Background animation suspension.
+- Mobile GPU optimization.
+- Automatic fallback when WebGPU or advanced GPU features are unavailable.
+
+The application must remain smooth on ordinary computers and Android phones.
+
+Do not require an expensive GPU to use the application.
+
+Add a Performance Settings panel where users can control graphics quality and animation intensity.
+
+==================================================
+04. COMPLETE ANIMATED WEBSITE
+==================================================
+
+Build an official professional website for NEXTRA SKILL.
+
+Website must not look like an ordinary template.
+
+It should look like a premium international AI technology product.
+
+WEBSITE PAGES:
+
+1. Home.
+2. About NEXTRA SKILL.
+3. AI Interview.
+4. Language Learning.
+5. Resume Builder.
+6. AI Study Planner.
+7. Career Guidance.
+8. Features.
+9. Pricing.
+10. Contact.
+11. Login.
+12. Registration.
+13. User Dashboard.
+14. Privacy Policy.
+15. Terms and Conditions.
+16. Help and Support.
+
+ANIMATED LANDING PAGE:
+
+Create a stunning animated homepage with:
+
+- Full-screen hero section.
+- Animated 3D AI character.
+- Glowing AI sphere.
+- Interactive particles.
+- Animated gradient background.
+- Floating feature cards.
+- Smooth scroll effects.
+- 3D card interactions.
+- Animated statistics.
+- Product demonstrations.
+- Animated testimonials.
+- Premium pricing section.
+- Interactive CTA buttons.
+- Beautiful footer.
+
+HERO TEXT:
+
+"Your Future Starts With NEXTRA SKILL."
+
+Subtitle:
+
+"Practice Interviews, Learn Languages, Build Professional Resumes and Unlock Your Career Potential with AI."
+
+CTA:
+- Start Learning.
+- Try AI Interview.
+- Build My Resume.
+
+The website must be fully responsive for desktop, tablet and mobile.
+
+==================================================
+05. WINDOWS DESKTOP APPLICATION
+==================================================
+
+Build a professional Windows application.
+
+Requirements:
+
+- Native-feeling desktop experience.
+- Professional window management.
+- Smooth navigation.
+- Animated sidebar.
+- Full-screen mode.
+- Minimize and maximize.
+- Proper window resizing.
+- Desktop notifications.
+- Secure authentication.
+- Automatic updates.
+- Persistent user settings.
+- File download support.
+- Keyboard shortcuts.
+
+Use a suitable desktop framework such as Electron or Tauri.
+
+==================================================
+06. ANDROID APPLICATION
+==================================================
+
+Build a complete Android application.
+
+Requirements:
+
+- Professional mobile interface.
+- Full-screen mobile dashboard.
+- Smooth touch animations.
+- Gesture navigation.
+- Animated mobile cards.
+- Real-time microphone access.
+- Voice conversation.
+- Push notifications.
+- Background-safe processing.
+- Offline-friendly lesson access.
+- Downloadable study materials.
+- Mobile file sharing.
+- Responsive layouts.
+- Secure local storage.
+
+Optimize animation and graphics for mobile hardware.
+
+==================================================
+07. REALISTIC MALE AND FEMALE AI VOICE SYSTEM
+==================================================
+
+Create a natural human-like voice interaction system.
+
+MALE VOICE:
+
+- Natural male voice.
+- Professional male interviewer.
+- Friendly male teacher.
+- Formal male voice.
+- Casual male voice.
+- Available regional accents.
+
+FEMALE VOICE:
+
+- Natural female voice.
+- Professional female interviewer.
+- Friendly female teacher.
+- Formal female voice.
+- Casual female voice.
+- Available regional accents.
+
+VOICE FEATURES:
+
+- Natural Text-to-Speech.
+- Speech-to-Text.
+- Real-time conversation.
+- Voice selection.
+- Speaking speed control.
+- Voice pitch where supported.
+- Language selection.
+- Accent selection.
+- Microphone control.
+- Voice interruption.
+- Conversation continuation.
+- Audio playback.
+- Voice history where enabled.
+
+Use high-quality licensed TTS and speech recognition services.
+
+Do not use robotic placeholder voices.
+
+==================================================
+08. ADVANCED AI INTERVIEW ENGINE
+==================================================
+
+Build a genuinely interactive AI interviewer.
+
+The AI must conduct real conversations and dynamically generate questions based on the user's answers.
+
+Interview Categories:
+
+- HR Interview.
+- Technical Interview.
+- Personal Interview.
+- Behavioural Interview.
+- Communication Interview.
+- Fresher Interview.
+- Experienced Interview.
+- Government Job Interview.
+- Private Job Interview.
+- Final Round Interview.
+- Management Interview.
+- IT Interview.
+- Software Development.
+- Banking.
+- Finance.
+- Marketing.
+- Sales.
+- Teaching.
+- Healthcare.
+- Engineering.
+- Customer Support.
+- Data Science.
+- Artificial Intelligence.
+- Other professional fields.
+
+INTERVIEW MODES:
+
+- Beginner.
+- Intermediate.
+- Advanced.
+- Expert.
+- Practice Mode.
+- Realistic Mock Interview.
+- Timed Interview.
+- Custom Interview.
+
+INTERVIEWER FEATURES:
+
+- Male AI interviewer.
+- Female AI interviewer.
+- Custom AI interviewer.
+- Animated interviewer avatar.
+- Natural speaking.
+- Listening animation.
+- Facial expressions where supported.
+- Dynamic follow-up questions.
+- Answer-aware conversations.
+- Difficulty adjustment.
+- Interview timer.
+- Question counter.
+- Interview pause and resume.
+- Interview summary.
+
+The interviewer must understand the user's actual response.
+
+Never simply repeat fixed questions regardless of what the user says.
+
+==================================================
+09. ADVANCED ANSWER ANALYSIS ENGINE
+==================================================
+
+After every answer, evaluate:
+
+- Answer relevance.
+- Accuracy.
+- Knowledge.
+- Grammar.
+- Communication.
+- Vocabulary.
+- Pronunciation.
+- Confidence indicators.
+- Logical thinking.
+- Technical correctness.
+- Clarity.
+- Completeness.
+
+Provide:
+
+- Score out of 100.
+- Strengths.
+- Weaknesses.
+- Missing information.
+- Improved answer.
+- Explanation.
+- Suggested practice.
+- Related learning resources.
+
+Clearly distinguish between factual correctness and subjective communication feedback.
+
+Never claim to measure a user's actual confidence or emotions with certainty based only on voice.
+
+==================================================
+10. INTELLIGENT PERSONALIZED STUDY PLANNER
+==================================================
+
+Create an intelligent learning recommendation engine.
+
+The system must analyze interview results and automatically generate an individual learning plan.
+
+Features:
+
+- Knowledge gap detection.
+- Weak topic identification.
+- Strong topic identification.
+- Daily study plan.
+- Weekly study plan.
+- Monthly study plan.
+- Recommended study hours.
+- Topic-wise lessons.
+- Practice exercises.
+- Revision sessions.
+- Mock tests.
+- Learning reminders.
+- Adaptive difficulty.
+
+Example:
+
+If a user scores:
+
+English: 40/100.
+Communication: 55/100.
+Technical Knowledge: 35/100.
+
+The AI must recommend additional study for these weak subjects.
+
+After new tests, update the study plan based on actual improvement.
+
+Never invent guaranteed preparation durations or guarantee job selection.
+
+==================================================
+11. ALL LANGUAGE LEARNING SYSTEM
+==================================================
+
+Build an AI-powered multilingual teaching platform.
+
+Support all languages available through the integrated AI and speech services.
+
+Include:
+
+- English.
+- Hindi.
+- French.
+- German.
+- Spanish.
+- Japanese.
+- Chinese.
+- Korean.
+- Arabic.
+- Russian.
+- Italian.
+- Portuguese.
+- Other supported languages.
+
+LEARNING LEVELS:
+
+- Beginner.
+- Elementary.
+- Intermediate.
+- Upper Intermediate.
+- Advanced.
+- Expert.
+
+LEARNING MODULES:
+
+- Speaking.
+- Listening.
+- Reading.
+- Writing.
+- Grammar.
+- Vocabulary.
+- Pronunciation.
+- Sentence Formation.
+- Translation.
+- Real-Life Conversations.
+- Business Communication.
+- Interview English.
+
+AI TEACHER:
+
+- Male teacher.
+- Female teacher.
+- Custom teacher.
+- Natural voice.
+- Interactive conversation.
+- Instant corrections.
+- Explanations in the user's preferred language.
+- Daily lessons.
+- Exercises.
+- Quizzes.
+- Revision.
+- Progress reports.
+
+==================================================
+12. ADVANCED AI RESUME BUILDER
+==================================================
+
+Create a complete working resume generation engine.
+
+Features:
+
+- Fresher Resume.
+- Experienced Resume.
+- Professional Resume.
+- Technical Resume.
+- International Resume.
+- Government Job Resume.
+- ATS-Friendly Resume.
+- Modern Resume.
+- Creative Resume.
+- Multiple professional templates.
+- AI writing.
+- Grammar correction.
+- Skill suggestions.
+- Profile summary.
+- Career objective.
+- Work experience.
+- Education.
+- Projects.
+- Certifications.
+- Achievements.
+- References where appropriate.
+
+ADVANCED FEATURES:
+
+- Job description-based resume suggestions.
+- ATS readability analysis.
+- Resume scoring.
+- Missing information detection.
+- Resume improvement suggestions.
+- Editable resume sections.
+- PDF generation.
+- DOCX generation.
+- Resume preview.
+- Resume download.
+- Multiple resume storage.
+
+Never fabricate qualifications, employment history or certifications.
+
+==================================================
+13. AI CAREER GUIDANCE
+==================================================
+
+Build a career development assistant.
+
+Features:
+
+- Career assessment.
+- Skill assessment.
+- Career recommendations.
+- Job role suggestions.
+- Career roadmap.
+- Required skill identification.
+- Learning resources.
+- Professional development.
+- Industry information.
+- Career progression tracking.
+
+==================================================
+14. AI PERSONAL KNOWLEDGE TEACHER
+==================================================
+
+Users must be able to learn any supported subject.
+
+Features:
+
+- Interactive teaching.
+- Simple explanations.
+- Step-by-step lessons.
+- Practical examples.
+- Topic summaries.
+- Exercises.
+- Quizzes.
+- Doubt solving.
+- Personalized teaching.
+- Revision.
+- Knowledge assessment.
+
+==================================================
+15. COMPLETE AI MEMORY AND HISTORY
+==================================================
+
+Implement persistent user-specific memory.
+
+Remember and organize:
+
+- Interview history.
+- Interview questions.
+- User answers.
+- Performance reports.
+- Learning progress.
+- Language lessons.
+- Resume versions.
+- Study plans.
+- Completed lessons.
+- Weak subjects.
+- Strong subjects.
+- Learning preferences.
+- Saved conversations.
+
+AI must use relevant previous learning data to improve future recommendations.
+
+Implement:
+- Database persistence.
+- Conversation history.
+- Memory retrieval.
+- User-controlled memory settings.
+- Data export.
+- Data deletion.
+- Backup.
+- Cross-device synchronization.
+
+Do not claim to remember information that was not actually saved.
+
+==================================================
+16. AI PERSONAL SUCCESS COACH
+==================================================
+
+Create an advanced AI coach that connects all learning modules.
+
+WORKFLOW:
+
+Step 1: Conduct an interview.
+
+Step 2: Analyze the answers.
+
+Step 3: Identify weaknesses.
+
+Step 4: Generate a personalized study plan.
+
+Step 5: Teach weak topics.
+
+Step 6: Give practice exercises.
+
+Step 7: Conduct another interview.
+
+Step 8: Compare results.
+
+Step 9: Update the study plan.
+
+Step 10: Track progress until the user's learning goals are achieved.
+
+The coach should provide realistic feedback and never promise guaranteed interview success.
+
+==================================================
+17. ADVANCED 3D AI AVATAR SYSTEM
+==================================================
+
+Create advanced animated AI avatars.
+
+Avatar types:
+
+- Professional Male.
+- Professional Female.
+- Custom Avatar.
+
+Animation states:
+
+- Idle.
+- Listening.
+- Speaking.
+- Thinking.
+- Explaining.
+- Smiling.
+- Responding.
+- Waiting.
+
+Features:
+
+- 3D avatar rendering.
+- Lip synchronization with generated speech.
+- Smooth transitions.
+- Facial animation where supported.
+- Eye movement.
+- Natural idle animation.
+- Voice waveform synchronization.
+
+Do not use a static image while claiming it is a fully animated talking avatar.
+
+Use suitable real-time avatar technology.
+
+==================================================
+18. ADVANCED ANIMATION SYSTEM
+==================================================
+
+Apply animations consistently throughout the website, desktop application and Android application.
+
+Required animation types:
+
+- Page entrance animations.
+- Page exit animations.
+- Scroll-triggered animations.
+- 3D object rotation.
+- Floating animations.
+- Particle animations.
+- Animated backgrounds.
+- Card hover animations.
+- Button interactions.
+- Sidebar transitions.
+- Modal animations.
+- Loading animations.
+- Progress animations.
+- AI listening animations.
+- AI speaking animations.
+- Voice waveform animations.
+- Chart animations.
+- Notification animations.
+- Theme transitions.
+
+Use motion thoughtfully.
+
+Provide a Reduced Motion setting for accessibility.
+
+==================================================
+19. DASHBOARD
+==================================================
+
+Create a personalized dashboard containing:
+
+- Welcome message.
+- AI Interview.
+- Language Learning.
+- Resume Builder.
+- Study Planner.
+- Career Guidance.
+- Personal Success Coach.
+- Performance Analytics.
+- Recent Activity.
+- Learning Goals.
+- Daily Tasks.
+- Study Streak.
+- Progress Charts.
+- Notifications.
+
+==================================================
+20. ANALYTICS AND PERFORMANCE REPORTS
+==================================================
+
+Generate comprehensive performance reports.
+
+Include:
+
+- Interview scores.
+- Question-wise results.
+- Communication scores.
+- Technical scores.
+- Language proficiency.
+- Learning progress.
+- Skill improvement.
+- Historical comparisons.
+- Recommended next steps.
+
+Use animated charts and professional visualizations.
+
+==================================================
+21. ADMIN DASHBOARD
+==================================================
+
+Build a secure administration system.
+
+Features:
+
+- User management.
+- User activity.
+- Subscription management.
+- Content management.
+- Interview categories.
+- Language lesson management.
+- AI service configuration.
+- Usage analytics.
+- System health.
+- Error monitoring.
+- Feedback management.
+- Role-based permissions.
+
+Protect administrative functionality using server-side authorization.
+
+==================================================
+22. DATABASE AND BACKEND
+==================================================
+
+Create a scalable, secure backend architecture.
+
+Suggested technologies:
+
+Frontend:
+- React.
+- TypeScript.
+- Next.js for the website.
+- Tailwind CSS.
+- Framer Motion.
+- Three.js where appropriate.
+
+Desktop:
+- Electron or Tauri.
+
+Mobile:
+- React Native or another suitable cross-platform framework.
+
+Backend:
+- Node.js.
+- NestJS or Express.
+- Secure REST APIs.
+- WebSockets for real-time interaction.
+
+Database:
+- PostgreSQL.
+- Redis where appropriate.
+- Secure file storage.
+
+Authentication:
+- Secure session or token-based authentication.
+- Role-based access control.
+
+AI:
+- Integrate suitable LLM APIs.
+- Speech recognition services.
+- Natural TTS services.
+- Resume generation services.
+
+Choose stable compatible versions and document the architecture.
+
+==================================================
+23. CROSS-PLATFORM SYNCHRONIZATION
+==================================================
+
+The same account must work on:
+
+- Official Website.
+- Windows Desktop.
+- Android.
+
+Synchronize:
+
+- User profile.
+- Learning history.
+- Interviews.
+- Resumes.
+- Study plans.
+- Language progress.
+- Memory.
+- Preferences.
+
+Changes made on one device should become available on other devices through secure backend synchronization.
+
+==================================================
+24. SECURITY AND PRIVACY
+==================================================
+
+Implement:
+
+- Encrypted communication.
+- Secure authentication.
+- Backend-protected API keys.
+- Input validation.
+- Authorization checks.
+- Secure file storage.
+- Rate limiting.
+- Abuse prevention.
+- Privacy controls.
+- User data export.
+- User data deletion.
+- Consent-based microphone access.
+- Transparent recording controls.
+
+Never expose API keys in frontend code.
+
+==================================================
+25. PERFORMANCE AND GPU OPTIMIZATION
+==================================================
+
+Performance is mandatory.
+
+- Optimize GPU rendering.
+- Avoid unnecessary re-rendering.
+- Lazy-load heavy 3D models.
+- Compress images and textures.
+- Optimize animations.
+- Manage memory.
+- Suspend unnecessary background effects.
+- Optimize network requests.
+- Cache appropriate resources.
+- Support lower-end devices.
+- Test different screen sizes.
+- Test real Android hardware.
+- Test Windows hardware.
+
+Provide GPU and animation quality settings.
+
+==================================================
+26. SUBSCRIPTION AND PRICING
+==================================================
+
+Support configurable plans:
+
+FREE PLAN:
+- Limited AI interviews.
+- Limited language lessons.
+- Basic resume generation.
+- Basic progress tracking.
+
+PRO PLAN:
+- More AI interviews.
+- Advanced answer analysis.
+- Personalized study plans.
+- More resume templates.
+- Expanded language learning.
+
+PREMIUM PLAN:
+- Advanced AI coaching.
+- Extended voice interaction.
+- Advanced analytics.
+- Additional AI services.
+- Premium learning features.
+
+Subscription limits must be enforced by the backend.
+
+Never display unlimited service claims unless actual infrastructure and pricing support them.
+
+==================================================
+27. REAL WORKING FUNCTIONALITY RULE
+==================================================
+
+THIS SECTION IS EXTREMELY IMPORTANT.
+
+Do not create fake features.
+
+Do not create:
+- Non-functional buttons.
+- Fake interview screens.
+- Fake voice calls.
+- Fake resume downloads.
+- Static AI responses pretending to be intelligent.
+- Dummy performance reports.
+- Hardcoded user history.
+- Decorative forms that do not submit.
+- Simulated successful API responses.
+
+Every important feature must be connected to its real implementation.
+
+If an external API or service is required:
+
+1. Identify the required service.
+2. Implement its integration.
+3. Create environment variable configuration.
+4. Validate API responses.
+5. Handle errors.
+6. Implement loading states.
+7. Implement retry handling.
+8. Document setup requirements.
+
+If credentials are missing, provide a clear configuration screen and setup instructions instead of pretending the feature works.
+
+==================================================
+28. TESTING AND QUALITY ASSURANCE
+==================================================
+
+Test every module.
+
+Testing must include:
+
+- Authentication tests.
+- AI interview tests.
+- Dynamic follow-up question tests.
+- Voice input tests.
+- Voice output tests.
+- Language lesson tests.
+- Resume generation tests.
+- PDF export tests.
+- DOCX export tests.
+- Database tests.
+- Memory persistence tests.
+- Cross-device synchronization tests.
+- GPU rendering tests.
+- Animation performance tests.
+- Responsive UI tests.
+- Security tests.
+- Error handling tests.
+
+Fix all critical bugs before release.
+
+==================================================
+29. PROJECT DEVELOPMENT PROCESS
+==================================================
+
+Follow this development order:
+
+PHASE 1:
+Project architecture and development environment.
+
+PHASE 2:
+Database and backend infrastructure.
+
+PHASE 3:
+Authentication and user profiles.
+
+PHASE 4:
+Premium animated design system.
+
+PHASE 5:
+Official website.
+
+PHASE 6:
+Windows application.
+
+PHASE 7:
+Android application.
+
+PHASE 8:
+AI interview engine.
+
+PHASE 9:
+Male and female voice engine.
+
+PHASE 10:
+Answer analysis and evaluation.
+
+PHASE 11:
+Personalized study planner.
+
+PHASE 12:
+Language learning engine.
+
+PHASE 13:
+Resume builder.
+
+PHASE 14:
+AI career guidance.
+
+PHASE 15:
+Persistent memory and history.
+
+PHASE 16:
+3D avatar and GPU animation optimization.
+
+PHASE 17:
+Admin dashboard and subscriptions.
+
+PHASE 18:
+Complete testing and deployment.
+
+==================================================
+30. FINAL DELIVERY REQUIREMENTS
+==================================================
+
+Deliver the complete NEXTRA SKILL project.
+
+Required deliverables:
+
+1. Fully working official website.
+2. Fully working Windows desktop application.
+3. Fully working Android application.
+4. Complete backend.
+5. Database schema and migrations.
+6. AI service integrations.
+7. Realistic male and female voice integration.
+8. Working interview engine.
+9. Answer evaluation engine.
+10. Personalized study planner.
+11. Multilingual teaching system.
+12. Working resume builder.
+13. Persistent user memory.
+14. Complete animated UI.
+15. GPU-accelerated visual effects.
+16. Admin dashboard.
+17. Environment configuration example.
+18. Installation guide.
+19. API documentation.
+20. Testing documentation.
+21. Deployment guide.
+
+Provide clean and maintainable source code.
+
+Use proper component architecture.
+
+Do not put the entire application into one giant source file.
+
+Create separate modules for frontend, backend, AI services, database, voice processing, resume generation, animation and platform-specific functionality.
+
+Maintain a clear README file.
+
+==================================================
+31. FINAL INSTRUCTION
+==================================================
+
+Build NEXTRA SKILL as a serious international-quality AI education and career development product.
+
+The final result must feel like a premium futuristic AI product.
+
+The UI must be beautiful.
+
+The animations must be smooth.
+
+The GPU effects must be optimized.
+
+The website must be professional.
+
+The Windows application must work.
+
+The Android application must work.
+
+The AI interviewer must genuinely conduct interviews.
+
+The AI teacher must genuinely teach.
+
+The language system must genuinely support conversations and learning.
+
+The resume builder must genuinely create downloadable resumes.
+
+The AI study coach must genuinely analyze answers and recommend learning activities.
+
+Every major feature must be implemented, integrated, tested and documented.
+
+Do not stop after creating the frontend.
+
+Do not mark unfinished functionality as complete.
+
+Work phase by phase, maintain a working application throughout development, and provide a final feature-by-feature testing report.
+
+PROJECT NAME: NEXTRA SKILL
+
+COMPANY: NEXTRA AI
+
+MISSION:
+HELP EVERY USER LEARN, IMPROVE, BUILD CONFIDENCE AND BECOME INTERVIEW READY.
